@@ -2,7 +2,7 @@ module github.com/phpandrew/TSG-Embroidery-Pro
 
 go 1.26.0
 
-toolchain go1.26.11
+toolchain go1.26.12
 
 require (
 	github.com/minio/selfupdate v0.6.0
