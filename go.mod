@@ -6,7 +6,7 @@ toolchain go1.26.12
 
 require (
 	github.com/minio/selfupdate v0.6.0
-	github.com/wailsapp/wails/v2 v2.17.2
+	github.com/wailsapp/wails/v2 v2.17.4
 	golang.org/x/image v0.49.0
 	golang.org/x/mod v0.44.0
 	golang.org/x/sys v0.51.0
